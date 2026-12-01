@@ -4,4 +4,4 @@ simple test deployment
 Production App: https://jacobe.barrycumbie.com 
 GCP IP Address: 35.238.254.103
 Github Profile: https://github.com/jacobej15 
-Github Repo: 
+Github Repo: https://jacobej15.github.io/vigilant-potato-echo-lab/
