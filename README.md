@@ -1,7 +1,7 @@
 # vigilant-potato-echo-lab
-simple test 
+simple test deployment 
 
-about app
-
-check out my app 35.238.254.103
-by https://github.com/jacobej15 
+Production App: https://jacobe.barrycumbie.com 
+GCP IP Address: 35.238.254.103
+Github Profile: https://github.com/jacobej15 
+Github Repo: 
